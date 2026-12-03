@@ -1,0 +1,29 @@
+name: Feature
+description: "New behaviour or a new capability."
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use made-up data only: never paste client documents, personal data, keys or sign-ins into an issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: "One line on what it does."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: "Who it helps."
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: "A check someone else can run, such as a test, a command or a measurement on named documents."
+    validations:
+      required: true

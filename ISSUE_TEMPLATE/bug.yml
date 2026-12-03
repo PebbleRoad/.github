@@ -1,0 +1,36 @@
+name: Bug
+description: "Something is broken or behaves unexpectedly."
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use made-up data only: never paste client documents, personal data, keys or sign-ins into an issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: "One line on what happens, then what should happen instead."
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How to see it
+      description: "The steps, command or document (made-up) that shows the problem, and the output."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: "Who it hurts and how often."
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: "A check someone else can run, such as a test, a command or a measurement on named documents."
+    validations:
+      required: true
